@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "reels": [
+    {
+      "id": "r001",
+      "title": "क्या आप जानते हैं? अंतरिक्ष में आवाज़ क्यों नहीं सुनाई देती?",
+      "category": "Space Fact",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "durationSec": 15
+    }
+  ]
+}

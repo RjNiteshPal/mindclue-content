@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account &amp; Data — MindClue</title>
+  <style>
+    :root { --bg: #0f1221; --card: #171b30; --text: #e2e8f0; --muted: #94a3b8; --accent: #ef4444; --border: #262c49; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 24px 16px 60px; }
+    .wrap { max-width: 760px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 32px 26px; box-shadow: 0 20px 50px rgba(0,0,0,0.35); }
+    .badge { display: inline-block; background: rgba(239,68,68,0.18); color: #fca5a5; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
+    h1 { margin: 0 0 8px; font-size: 26px; color: #fff; }
+    h2 { margin-top: 24px; font-size: 18px; color: #c4b5fd; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { font-size: 15px; }
+    .btn { display: inline-block; margin-top: 14px; background: #7c3aed; color: #fff; font-weight: 700; padding: 12px 22px; border-radius: 12px; text-decoration: none; }
+    .btn:hover { background: #6d28d9; }
+    a { color: #38bdf8; }
+    .footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">MindClue Data Deletion</span>
+    <h1>Request Account &amp; Data Deletion</h1>
+    <p>You can permanently delete your <strong>MindClue</strong> (<code>com.mindclue.app</code>) account and all associated personal data at any time.</p>
+
+    <h2>Option 1: Delete via Email Request</h2>
+    <p>Send an email from your registered email address with the subject <strong>"Delete MindClue Account"</strong>:</p>
+    <a class="btn" href="mailto:rjniteshpal@gmail.com?subject=Delete%20MindClue%20Account&body=Please%20permanently%20delete%20my%20MindClue%20account%20and%20all%20associated%20data.">Request Account Deletion via Email</a>
+
+    <h2>What Data Is Deleted?</h2>
+    <ul>
+      <li>Your Firebase Authentication account (email address and login credentials).</li>
+      <li>Your Cloud Firestore profile (display name, email, weekly points, total points, and solved history).</li>
+    </ul>
+    <p>Deletion requests are processed within <strong>7 business days</strong>. Once deleted, your leaderboard rank and points cannot be recovered.</p>
+
+    <div class="footer">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+    </div>
+  </div>
+</body>
+</html>
